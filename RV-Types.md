@@ -1,5 +1,5 @@
 * Camper Trailers
-* Pop Out Campe
+* Pop Out Camper
 * Pop Top Camper
 * Caravan (no toilet)
 * Caravan (w/toilet)
